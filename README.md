@@ -39,5 +39,3 @@ college-app/
 ├── .gitignore
 └── README.md
 ```
-
-nent structure and inline comments in the code.
