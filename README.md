@@ -1,6 +1,6 @@
-# College App - Adamas University Academic Portal
+# College App - Adamas University Academic Portal clone
 
-A comprehensive multi-role academic management system built with React. Supports Student, Faculty, and Admin dashboards with features for course management, attendance tracking, grade management, and more.
+A comprehensive multi-role academic management system. Supports Student, Faculty, and Admin dashboards with features for course management, attendance tracking, grade management, and more.
 
 ## Project Structure
 
