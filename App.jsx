@@ -1,10 +1,10 @@
 import React, { useState } from "react";
-import { LoginPage } from "./components/Login/LoginPage";
-import { StudentDashboard } from "./components/Dashboard/StudentDashboard/StudentDashboard";
-import { FacultyDashboard } from "./components/Dashboard/FacultyDashboard/FacultyDashboard";
-import { AdminDashboard } from "./components/Dashboard/AdminDashboard/AdminDashboard";
-import { Topbar, Sidebar } from "./components/Common/Layout";
-import "./styles/main.css";
+import LoginPage from "./LoginPage";
+import StudentDashboard from "./StudentDashboard";
+import FacultyDashboard from "./FacultyDashboard";
+import AdminDashboard from "./AdminDashboard";
+import { Topbar, Sidebar } from "./Layout";
+import "./main.css";
 
 function App() {
   const [user, setUser] = useState(null);

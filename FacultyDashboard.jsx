@@ -5,10 +5,10 @@ import {
   ROSTER,
   INITIAL_ATTENDANCE,
   INITIAL_GRADES,
-} from "../../../data/mockData";
-import { letterGrade } from "../../../utils/helpers";
+} from "./data/mockData";
+import { letterGrade } from "./helpers";
 
-export function FacultyDashboard({ user }) {
+export default function FacultyDashboard({ user }) {
   const [activeTab, setActiveTab] = useState("overview");
   const [courses] = useState(
     INITIAL_COURSES.filter((c) => c.instructor === user.name)

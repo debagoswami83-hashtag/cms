@@ -7,9 +7,9 @@ import {
   ADMIN_FINANCE_SUMMARY,
   ADMIN_ANNOUNCEMENTS,
   INITIAL_NOTICES,
-} from "../../../data/mockData";
+} from "./data/mockData";
 
-export function AdminDashboard() {
+export default function AdminDashboard() {
   const [activeTab, setActiveTab] = useState("overview");
   const [courses, setCourses] = useState(INITIAL_COURSES);
   const [announcements, setAnnouncements] = useState(ADMIN_ANNOUNCEMENTS);

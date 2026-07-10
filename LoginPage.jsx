@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import { Mail, Lock, Eye, EyeOff, AlertCircle } from "lucide-react";
-import { ACCOUNTS } from "../../data/mockData";
+import { ACCOUNTS } from "./data/mockData";
 
-export function LoginPage({ onLogin }) {
+export default function LoginPage({ onLogin }) {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
@@ -24,7 +24,7 @@ export function LoginPage({ onLogin }) {
 
       const account = ACCOUNTS[email];
       if (!account || account.password !== password) {
-        setError("Invalid email or password. Try the demo accounts.");
+        setError("Invalid email or password.");
         setIsLoading(false);
         return;
       }
@@ -98,14 +98,7 @@ export function LoginPage({ onLogin }) {
           </button>
         </form>
 
-        <div style={styles.demoAccounts}>
-          <p style={styles.demoTitle}>Demo Accounts:</p>
-          <ul style={styles.demoList}>
-            <li><strong>Student:</strong> debadrita.goswami@adamasuniversity.ac.in / student123</li>
-            <li><strong>Faculty:</strong> tushar.dey@adamasuniversity.ac.in / faculty123</li>
-            <li><strong>Admin:</strong> priya.nair@adamasuniversity.ac.in / admin123</li>
-          </ul>
-        </div>
+        {/* Demo accounts removed */}
       </div>
     </div>
   );

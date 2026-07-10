@@ -14,10 +14,10 @@ import {
   TIMETABLE,
   INITIAL_FEES,
   INITIAL_NOTICES,
-} from "../../../data/mockData";
-import { letterGrade } from "../../../utils/helpers";
+} from "./data/mockData";
+import { letterGrade } from "./helpers";
 
-export function StudentDashboard({ user }) {
+export default function StudentDashboard({ user }) {
   const [activeTab, setActiveTab] = useState("overview");
   const [courses, setCourses] = useState(INITIAL_COURSES);
   const [grades, setGrades] = useState(INITIAL_GRADES[user.id] || {});
