@@ -6,7 +6,8 @@ export const ACCOUNTS = {
     id: "S1001",
     initials: "DG",
     roleLabel: "Student",
-  },
+  }
+  ,
   "nitsh.kumar@adamasuniversity.ac.in": {
     password: "faculty123",
     role: "faculty",
